@@ -1,3 +1,14 @@
+> **My fork of the ESME MLOps course labs** (forked from [Raijin876/mlops-lab](https://github.com/Raijin876/mlops-lab), November 2025).
+> On top of the course material, I:
+> - wrote the data preprocessing step in pandas (duplicates removed, whitespace stripped) and its pytest unit tests;
+> - set up linting and pre-commit hooks;
+> - versioned the datasets with DVC, imported from the upstream data stores;
+> - managed the environment and dependencies with Poetry.
+>
+> The original lab instructions follow.
+
+---
+
 # MLOps Foundations – Day 1: Local or On-Prem MLOps
 
 ## Lab Overview
